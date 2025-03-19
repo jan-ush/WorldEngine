@@ -1,0 +1,36 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+.button-normal{
+  background-color: #ff2e2e;
+  transition-duration: 0.3s;
+  font-family: Monospace;
+  border-radius: 12px;
+  box-shadow: inset 0 0 10px #ffffff;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  padding: 4px 4px;
+  margin: 8px 0;
+  cursor: crosshair;
+  width: 100%;
+}
+
+.button-normal:hover {
+  background-color: #ff2e2e;
+  box-shadow: inset 0 0 12px #292929; 
+  transition-duration: 0.3s;
+}
+
+.button-normal:active {
+  transform: scale(1);
+  background-color: #7d7d7d;
+  transition-duration: 0.01s;
+ 
+}
+
